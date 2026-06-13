@@ -1,0 +1,10 @@
+# ── Core Dependencies ─────────────────────────────────────────────────────────
+
+dlib-binary>=19.24        # Pre-built dlib wheel — avoids Windows compilation issues
+face_recognition>=1.3.0   # 128-d face embeddings via dlib ResNet-34
+opencv-python>=4.8.0      # Image I/O, webcam capture, drawing utilities
+numpy>=1.24.0             # Array and math operations
+
+# ── Dashboard ─────────────────────────────────────────────────────────────────
+# tkinter ships with Python by default — no separate install needed.
+# If missing on Windows, run: python -m pip install tk
